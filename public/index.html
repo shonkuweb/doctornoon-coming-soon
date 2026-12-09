@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b100f" />
+    <meta name="description" content="Your website demo will be live within 24 hours. Built with love by team ShonkuWEB." />
+    <title>Your demo is on its way · ShonkuWEB</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <canvas id="sand" aria-hidden="true"></canvas>
+    <main>
+      <div class="countdown-scene">
+        <div class="hourglass" aria-hidden="true">
+          <svg viewBox="0 0 40 52" fill="none">
+            <path class="glass" d="M8 5h24M8 47h24M11 6c0 11 2 14 9 20-7 6-9 9-9 20M29 6c0 11-2 14-9 20 7 6 9 9 9 20" />
+            <path class="sand-top" d="M14 14h12c-1 4-3 6-6 9-3-3-5-5-6-9Z" />
+            <path class="sand-bottom" d="m13 43 7-8 7 8H13Z" />
+            <path class="sand-stream" d="M20 25v11" />
+          </svg>
+        </div>
+        <h1><span>Your website demo</span><br />will be live <em>within</em></h1>
+        <div class="clock" role="timer" aria-live="off" aria-label="Countdown loading">
+          <div class="unit" data-unit="hours">
+            <div class="digits" aria-hidden="true"><span class="digit">—</span><span class="digit">—</span></div>
+            <span class="unit-label" aria-hidden="true">Hours</span>
+          </div>
+          <span class="separator" aria-hidden="true"><i></i><i></i></span>
+          <div class="unit" data-unit="minutes">
+            <div class="digits" aria-hidden="true"><span class="digit">—</span><span class="digit">—</span></div>
+            <span class="unit-label" aria-hidden="true">Minutes</span>
+          </div>
+          <span class="separator" aria-hidden="true"><i></i><i></i></span>
+          <div class="unit" data-unit="seconds">
+            <div class="digits" aria-hidden="true"><span class="digit">—</span><span class="digit">—</span></div>
+            <span class="unit-label" aria-hidden="true">Seconds</span>
+          </div>
+        </div>
+        <div class="sand-bed" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+    </main>
+    <footer>Built with love <span class="heart" aria-hidden="true">♡</span> by team <strong>ShonkuWEB</strong></footer>
+  </body>
+</html>
