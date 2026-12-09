@@ -11,7 +11,6 @@ let width = innerWidth;
 let height = innerHeight;
 let previous = '';
 let particles = [];
-let ambient = [];
 let beds = [];
 let frame = 0;
 let previousFrame = 0;
@@ -29,14 +28,6 @@ function resize() {
     const rect = element.getBoundingClientRect();
     return { x: rect.x + rect.width / 2, y: rect.y, spread: rect.width };
   });
-  ambient = Array.from({ length: width < 600 ? 26 : 55 }, () => ({
-    x: Math.random() * width,
-    y: Math.random() * height,
-    size: Math.random() * 1.1 + .3,
-    speed: Math.random() * 7 + 3,
-    alpha: Math.random() * .17 + .03,
-    phase: Math.random() * Math.PI * 2,
-  }));
 }
 
 function dissolve(element, character, isMinute, now) {
@@ -110,14 +101,6 @@ function render(now) {
   previousFrame = now;
   context.clearRect(0, 0, width, height);
   context.fillStyle = '#e6c89c';
-
-  for (const grain of ambient) {
-    grain.y += grain.speed * delta;
-    grain.x += Math.sin(now * .0003 + grain.phase) * delta * 2;
-    if (grain.y > height) { grain.y = -3; grain.x = Math.random() * width; }
-    context.globalAlpha = grain.alpha;
-    context.fillRect(grain.x, grain.y, grain.size, grain.size);
-  }
 
   // A quiet bed of grains catches the falling digits.
   beds.forEach((bed, bedIndex) => {
